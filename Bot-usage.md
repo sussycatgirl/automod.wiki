@@ -1,1 +1,18 @@
-...
+## Commands
+A dry list of all currently available commands (might be outdated if I forget to edit this page): \
+`/admins` - Allows you to add people as bot admins on your server, which will allow them to change the bot's configuration \
+`/moderators` - Same as /admins, but moderators can only perform actions such as warning users \
+`/debug` - Simple debug command, prints a few IDs \
+`/ping` - Pong! \
+`/prefix` - Allows bot admins to change the bot prefix on the server \
+`/settings` - Currently resets the configuration, will do something actually useful soon:tm: \
+`/test` - Why am I even including this \
+`/warn` - Allows moderators to create a warning for a user. Warnings are permanently stored, until manually deleted. \
+`/warns` - `/warns` shows a list of users with the most warnings. `/warns @user` shows all warnings for a user. `/warns @user csv` also sends a .csv file with all infractions. `/warns rm [ID]` deletes an infraction. \
+`/whitelist` - Whitelisted users will be able to bypass antispam rules.
+
+## Antispam
+The bot has a configurable antispam system. Currently "configurable" means that rules have to be manually created by directly accessing the database, but a way for normal users to set the bot up is coming soon:tm:.
+
+## Yes
+As you can see, the bot is very much in an alpha state and until I sort out the issues it shouldn't be relied on.
