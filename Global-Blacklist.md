@@ -1,5 +1,3 @@
-# Global blacklist
-
 The Global Blacklist is an opt-out feature which prevents flagged users from joining your server. This is reserved for users who are significantly violating Revolt's ToS and are pending termination. In reality, it's unlikely that you will ever encounter this.
 
 AutoMod will show a warning on a flagged user's infraction list:
