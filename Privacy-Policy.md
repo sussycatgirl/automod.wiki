@@ -60,8 +60,6 @@ The bridge has the purpose of listening to text messages on both Revolt and Disc
   
 - Server IDs
 
-- Message IDs
-
 Additionally, message content, attachments, usernames and avatar URLs will **not** be stored by AutoMod, but will need to be shared with the other platform. Other user identifiers will not be shared.
 
 If a message is deleted on one platform, the bridge will try to redact it from the other, however this might sometimes fail due to technical problems or limitations. In that case, it is the responsibility of the Discord or Revolt server owner to remove the message.
