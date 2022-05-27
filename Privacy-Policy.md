@@ -110,4 +110,4 @@ To request any of the above, you may send an email to the email address linked b
 
 If you have questions regarding this privacy policy or wish to exercise your rights according to the GDPR, you may contact us per email at [contact@automod.me](mailto:contact@automod.me).
 
-For general inquiries, you can also join our revolt server [here](https://rvlt.gg/jan).
+For general inquiries, you can also join our Revolt server [here](https://rvlt.gg/jan).
