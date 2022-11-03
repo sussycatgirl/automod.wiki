@@ -18,4 +18,4 @@ If you wish to disable this feature for your server, run the following command: 
 Since I'm essentially elevating myself to platform moderation with this, I want to be as transparent as possible about it.
 This will only ever be used if someone is posing a serious threat and if I'm not able to immediately contact a platform moderator.
 
-You can always retrieve the complete list of flagged users via the API at https://automod-api.janderedev.xyz/stats/global_blacklist, and read the relevant source code ([botadm.ts](https://github.com/janderedev/automod/blob/master/bot/src/bot/commands/botadm.ts#L151=), [event_handler.ts](https://github.com/janderedev/automod/blob/master/bot/src/bot/modules/event_handler.ts#L53=)).
+You can always retrieve the complete list of flagged users via the API at https://api.automod.me/stats/global_blacklist, and read the relevant source code ([botadm.ts](https://github.com/janderedev/automod/blob/master/bot/src/bot/commands/botadm.ts#L151=), [event_handler.ts](https://github.com/janderedev/automod/blob/master/bot/src/bot/modules/event_handler.ts#L53=)).
